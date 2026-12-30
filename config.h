@@ -9,9 +9,6 @@
 #define COMPRESSION
 #define COMPRESSION_THRESHOLD 2048
 
-#define ONLINE_MODE
-#define ONLINE_MODE_AUTH // Requires ONLINE_MODE which authticates to mojang servers.
-
 #define SPAWN_X 0.00
 #define SPAWN_Y 26.00
 #define SPAWN_Z 0.00
