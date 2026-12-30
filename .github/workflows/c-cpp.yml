@@ -1,3 +1,4 @@
+
 name: UCraft Windows Build
 
 on:
@@ -16,10 +17,12 @@ jobs:
         run: cmake -S . -B build
 
       - name: Build
-        run: cmake --build build --config Release
+        run: cmake --build build --config Release --target UCraft
 
       - name: Upload executable
         uses: actions/upload-artifact@v4
         with:
           name: UCraft-Windows
-          path: build/**/*.exe
+          path: build/src/Release/UCraft.exe
+          if-no-files-found: error
+
