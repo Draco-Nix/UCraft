@@ -13,15 +13,13 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Configure
-        run: ./configure
-        shell: bash
+        run: cmake -S . -B build
 
       - name: Build
-        run: make
-        shell: bash
+        run: cmake --build build --config Release
 
       - name: Upload executable
         uses: actions/upload-artifact@v4
         with:
           name: UCraft-Windows
-          path: "*.exe"
+          path: build/**/*.exe
