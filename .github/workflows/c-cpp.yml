@@ -1,0 +1,27 @@
+name: UCraft Windows Build
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure
+        run: ./configure
+        shell: bash
+
+      - name: Build
+        run: make
+        shell: bash
+
+      - name: Upload executable
+        uses: actions/upload-artifact@v4
+        with:
+          name: UCraft-Windows
+          path: "*.exe"
