@@ -12,9 +12,9 @@
 #define LOG_BUFFER_SIZE 1024
 #define READBUFSIZE 4096
 
-#define AUTH_HOST "sessionserver.mojang.com"
-#define AUTH_HOST_PORT "443"
-#define AUTH_TIMEOUT 800 // Number of ticks before timing out
+// #define AUTH_HOST "sessionserver.mojang.com"
+// #define AUTH_HOST_PORT "443"
+// #define AUTH_TIMEOUT 800 // Number of ticks before timing out
 
 #define PLAYER_BASE 0x4
 
